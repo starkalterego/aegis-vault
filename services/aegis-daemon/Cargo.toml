@@ -1,0 +1,11 @@
+[package]
+name = "aegis-daemon"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+aegis-proto = { path = "../../crates/aegis-proto" }
+aegis-enclave = { path = "../../crates/aegis-enclave" }
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }

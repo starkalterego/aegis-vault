@@ -1,0 +1,9 @@
+[package]
+name = "aegis-enclave"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+aegis-proto = { path = "../aegis-proto" }
+windows = { workspace = true }
+thiserror = { workspace = true }
